@@ -1,1 +1,5 @@
-
+print('Memulai proses pengunduhan dataset dari Kaggle...')
+dataset_path = kagglehub.dataset_download(
+    'kambingbersayaphitam/speech-dataset-of-human-and-ai-generated-voices'
+)
+print(f'Dataset tersimpan di: {dataset_path}')
